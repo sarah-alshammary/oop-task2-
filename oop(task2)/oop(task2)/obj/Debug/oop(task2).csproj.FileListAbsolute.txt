@@ -1,0 +1,7 @@
+C:\Users\sarah\Downloads\oop(task2)\oop(task2)\bin\Debug\oop(task2).exe.config
+C:\Users\sarah\Downloads\oop(task2)\oop(task2)\bin\Debug\oop(task2).exe
+C:\Users\sarah\Downloads\oop(task2)\oop(task2)\bin\Debug\oop(task2).pdb
+C:\Users\sarah\Downloads\oop(task2)\oop(task2)\obj\Debug\oop(task2).csproj.AssemblyReference.cache
+C:\Users\sarah\Downloads\oop(task2)\oop(task2)\obj\Debug\oop(task2).csproj.CoreCompileInputs.cache
+C:\Users\sarah\Downloads\oop(task2)\oop(task2)\obj\Debug\oop(task2).exe
+C:\Users\sarah\Downloads\oop(task2)\oop(task2)\obj\Debug\oop(task2).pdb
